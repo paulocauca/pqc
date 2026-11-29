@@ -19,10 +19,10 @@ The main objectives of this repository are:
 Here are the direct links to the latest study sheets and news digests:
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
-- **English (EN):** [Day 70 - Post-Quantum Group Messaging & MLS (IETF draft-ietf-mls-pq-ciphersuites-08 & draft-adyta-mls-pq-00): ML-KEM/ML-DSA Cipher Suites, TreeKEM Hybrid Combiners, and Asynchronous Ratchet Rotation (2026-11-28)](en/2026-11-28-pqc_mls_group_messaging_treekem_ciphersuites.pdf)
-- **Português (PT-BR):** [Dia 70 - Mensageria em Grupo Pós-Quântica e MLS (IETF draft-ietf-mls-pq-ciphersuites-08 e draft-adyta-mls-pq-00): Cipher Suites ML-KEM/ML-DSA, Combinadores Híbridos no TreeKEM e Rotação Assíncrona de Ratchet (2026-11-28)](pt-BR/2026-11-28-pqc_mls_group_messaging_treekem_ciphersuites.pdf)
-- **English (EN):** [Day 70 - Post-Quantum Group Messaging & MLS (IETF draft-ietf-mls-pq-ciphersuites-08 & draft-adyta-mls-pq-00): ML-KEM/ML-DSA Cipher Suites, TreeKEM Hybrid Combiners, and Asynchronous Ratchet Rotation (2026-11-28)](en/2026-11-28-pqc_mls_group_messaging_treekem_ciphersuites.pdf)
-- **Português (PT-BR):** [Dia 70 - Mensageria em Grupo Pós-Quântica e MLS (IETF draft-ietf-mls-pq-ciphersuites-08 e draft-adyta-mls-pq-00): Cipher Suites ML-KEM/ML-DSA, Combinadores Híbridos no TreeKEM e Rotação Assíncrona de Ratchet (2026-11-28)](pt-BR/2026-11-28-pqc_mls_group_messaging_treekem_ciphersuites.pdf)
+- **English (EN):** [Day 71 - Post-Quantum Passwordless Authentication & FIDO2/WebAuthn (draft-vitap-ml-dsa-webauthn-05 & draft-ietf-jose-pq-composite-sigs-06): CTAP-HID 8182-Byte Framing Bottlenecks, Minimal FIDO MDS Attestation, and COSE Composite ML-DSA (2026-11-29)](en/2026-11-29-pqc_webauthn_fido2_ctap_mldsa_passkeys.pdf)
+- **Português (PT-BR):** [Dia 71 - Autenticação Passwordless Pós-Quântica e FIDO2/WebAuthn (draft-vitap-ml-dsa-webauthn-05 e draft-ietf-jose-pq-composite-sigs-06): Gargalos de Framing CTAP-HID de 8182 Bytes, Atestação Mínima via FIDO MDS e ML-DSA Composto em COSE (2026-11-29)](pt-BR/2026-11-29-pqc_webauthn_fido2_ctap_mldsa_passkeys.pdf)
+- **English (EN):** [Day 71 - Post-Quantum Passwordless Authentication & FIDO2/WebAuthn (draft-vitap-ml-dsa-webauthn-05 & draft-ietf-jose-pq-composite-sigs-06): CTAP-HID 8182-Byte Framing Bottlenecks, Minimal FIDO MDS Attestation, and COSE Composite ML-DSA (2026-11-29)](en/2026-11-29-pqc_webauthn_fido2_ctap_mldsa_passkeys.pdf)
+- **Português (PT-BR):** [Dia 71 - Autenticação Passwordless Pós-Quântica e FIDO2/WebAuthn (draft-vitap-ml-dsa-webauthn-05 e draft-ietf-jose-pq-composite-sigs-06): Gargalos de Framing CTAP-HID de 8182 Bytes, Atestação Mínima via FIDO MDS e ML-DSA Composto em COSE (2026-11-29)](pt-BR/2026-11-29-pqc_webauthn_fido2_ctap_mldsa_passkeys.pdf)
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
 
@@ -257,6 +257,11 @@ N/A
 - [IETF Internet-Draft: A Hybrid Post-Quantum KEM for the Messaging Layer Security (MLS) Protocol (draft-adyta-mls-pq-00)](https://www.ietf.org/archive/id/draft-adyta-mls-pq-00.html)
 - [IACR ePrint 2026/034: Amortized Post-Quantum (APQ) Combiners for Messaging Layer Security (MLS) in OpenMLS](https://eprint.iacr.org/2026/034.pdf)
 - [QuantaKrypto Analysis: IETF Advances Post-Quantum MLS Cipher Suites to Last Call (November 2026)](https://quantakrypto.com/news/2026-11-20/ietf-post-quantum-mls-cipher-suites)
+
+### Daily Tracking News & Resources (2026-11-29)
+- [IETF draft-vitap-ml-dsa-webauthn-05: ML-DSA for Web Authentication (WebAuthn / CTAP2)](https://datatracker.ietf.org/doc/html/draft-vitap-ml-dsa-webauthn-05)
+- [IETF JOSE WG draft-ietf-jose-pq-composite-sigs-06: PQ/T Hybrid Composite Signatures for JOSE and COSE](https://datatracker.ietf.org/doc/html/draft-ietf-jose-pq-composite-sigs-06)
+- [IETF COSE WG draft-mott-cose-sqisign-09: COSE and JOSE Registrations for SQIsign](https://datatracker.ietf.org/doc/html/draft-mott-cose-sqisign-09)
 
 ### NIST PQC Project Links
 *   [NIST Post-Quantum Cryptography Standardization Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
