@@ -19,10 +19,10 @@ The main objectives of this repository are:
 Here are the direct links to the latest study sheets and news digests:
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
-- **English (EN):** [Day 72 - Post-Quantum Lightweight Authenticated Key Exchange (IETF LAKE WG draft-ietf-lake-pqsuites-02 & draft-ietf-lake-authkem-edhoc-01): The EDHOC-to-LAKE Protocol Transition, ML-KEM/ML-DSA Cipher Suites, and Signature-Free 5-Flight PQ-Noise Method 5 (2026-11-30)](en/2026-11-30-pqc_lake_edhoc_authkem_constrained_iot.pdf)
-- **Português (PT-BR):** [Dia 72 - Troca de Chaves Autenticada Leve Pós-Quântica (IETF LAKE WG draft-ietf-lake-pqsuites-02 e draft-ietf-lake-authkem-edhoc-01): A Transição de Protocolo EDHOC para LAKE, Cipher Suites ML-KEM/ML-DSA e o Método 5 PQ-Noise de 5 Voos sem Assinaturas (2026-11-30)](pt-BR/2026-11-30-pqc_lake_edhoc_authkem_constrained_iot.pdf)
-- **English (EN):** [Day 72 - Post-Quantum Lightweight Authenticated Key Exchange (IETF LAKE WG draft-ietf-lake-pqsuites-02 & draft-ietf-lake-authkem-edhoc-01): The EDHOC-to-LAKE Protocol Transition, ML-KEM/ML-DSA Cipher Suites, and Signature-Free 5-Flight PQ-Noise Method 5 (2026-11-30)](en/2026-11-30-pqc_lake_edhoc_authkem_constrained_iot.pdf)
-- **Português (PT-BR):** [Dia 72 - Troca de Chaves Autenticada Leve Pós-Quântica (IETF LAKE WG draft-ietf-lake-pqsuites-02 e draft-ietf-lake-authkem-edhoc-01): A Transição de Protocolo EDHOC para LAKE, Cipher Suites ML-KEM/ML-DSA e o Método 5 PQ-Noise de 5 Voos sem Assinaturas (2026-11-30)](pt-BR/2026-11-30-pqc_lake_edhoc_authkem_constrained_iot.pdf)
+- **English (EN):** [Day 73 - Post-Quantum PKI Lifecycle Management (CMP RFC 9810, RFC 9935 & draft-liu-lamps-cmp-pqc-algorithms): ML-KEM Decryption Proof-of-Possession, KEM-Based MAC Protection, and Seed-Retaining Private Keys (2026-12-01)](en/2026-12-01-pqc_cmp_rfc9810_rfc9935_pki_lifecycle.pdf)
+- **Português (PT-BR):** [Dia 73 - Gerenciamento de Ciclo de Vida PKI Pós-Quântico (CMP RFC 9810, RFC 9935 e draft-liu-lamps-cmp-pqc-algorithms): Proof-of-Possession por Descriptografia ML-KEM, Proteção MAC Baseada em KEM e Chaves Privadas com Retenção de Seed (2026-12-01)](pt-BR/2026-12-01-pqc_cmp_rfc9810_rfc9935_pki_lifecycle.pdf)
+- **English (EN):** [Day 73 - Post-Quantum PKI Lifecycle Management (CMP RFC 9810, RFC 9935 & draft-liu-lamps-cmp-pqc-algorithms): ML-KEM Decryption Proof-of-Possession, KEM-Based MAC Protection, and Seed-Retaining Private Keys (2026-12-01)](en/2026-12-01-pqc_cmp_rfc9810_rfc9935_pki_lifecycle.pdf)
+- **Português (PT-BR):** [Dia 73 - Gerenciamento de Ciclo de Vida PKI Pós-Quântico (CMP RFC 9810, RFC 9935 e draft-liu-lamps-cmp-pqc-algorithms): Proof-of-Possession por Descriptografia ML-KEM, Proteção MAC Baseada em KEM e Chaves Privadas com Retenção de Seed (2026-12-01)](pt-BR/2026-12-01-pqc_cmp_rfc9810_rfc9935_pki_lifecycle.pdf)
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
 
@@ -268,6 +268,12 @@ N/A
 - [IETF LAKE WG: draft-ietf-lake-authkem-edhoc-01 — KEM-based Authentication for EDHOC / LAKE Method 5 (Sep/Nov 2026)](https://datatracker.ietf.org/doc/html/draft-ietf-lake-authkem-edhoc-01)
 - [IETF 127 LAKE WG Presentation: Quantum-Resistant Cipher Suites for LAKE & DTLS 1.3 vs. LAKE Benchmarks (Nov 2026)](https://datatracker.ietf.org/meeting/127/materials/slides-127-lake-05-draft-ietf-lake-pqsuites-00)
 - [RFC 9528: Ephemeral Diffie-Hellman Over COSE (EDHOC) & RFC 9935: X.509 ML-KEM Algorithm Identifiers](https://www.rfc-editor.org/rfc/rfc9528)
+
+### Daily Tracking News & Resources (2026-12-01)
+- [IETF RFC 9935: Internet X.509 Public Key Infrastructure - Algorithm Identifiers for ML-KEM (March 2026)](https://www.rfc-editor.org/info/rfc9935)
+- [IETF LAMPS WG draft-liu-lamps-cmp-pqc-algorithms-00: Post-Quantum Algorithm Profiles for the Certificate Management Protocol (CMP)](https://datatracker.ietf.org/doc/draft-liu-lamps-cmp-pqc-algorithms/)
+- [IETF RFC 9810: Internet X.509 Public Key Infrastructure -- Certificate Management Protocol (CMPv3)](https://www.rfc-editor.org/info/rfc9810)
+- [IETF RFC 9936: Use of ML-KEM in the Cryptographic Message Syntax (CMS)](https://www.rfc-editor.org/info/rfc9936)
 
 ### NIST PQC Project Links
 *   [NIST Post-Quantum Cryptography Standardization Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
