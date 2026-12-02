@@ -19,10 +19,10 @@ The main objectives of this repository are:
 Here are the direct links to the latest study sheets and news digests:
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
-- **English (EN):** [Day 73 - Post-Quantum PKI Lifecycle Management (CMP RFC 9810, RFC 9935 & draft-liu-lamps-cmp-pqc-algorithms): ML-KEM Decryption Proof-of-Possession, KEM-Based MAC Protection, and Seed-Retaining Private Keys (2026-12-01)](en/2026-12-01-pqc_cmp_rfc9810_rfc9935_pki_lifecycle.pdf)
-- **Português (PT-BR):** [Dia 73 - Gerenciamento de Ciclo de Vida PKI Pós-Quântico (CMP RFC 9810, RFC 9935 e draft-liu-lamps-cmp-pqc-algorithms): Proof-of-Possession por Descriptografia ML-KEM, Proteção MAC Baseada em KEM e Chaves Privadas com Retenção de Seed (2026-12-01)](pt-BR/2026-12-01-pqc_cmp_rfc9810_rfc9935_pki_lifecycle.pdf)
-- **English (EN):** [Day 73 - Post-Quantum PKI Lifecycle Management (CMP RFC 9810, RFC 9935 & draft-liu-lamps-cmp-pqc-algorithms): ML-KEM Decryption Proof-of-Possession, KEM-Based MAC Protection, and Seed-Retaining Private Keys (2026-12-01)](en/2026-12-01-pqc_cmp_rfc9810_rfc9935_pki_lifecycle.pdf)
-- **Português (PT-BR):** [Dia 73 - Gerenciamento de Ciclo de Vida PKI Pós-Quântico (CMP RFC 9810, RFC 9935 e draft-liu-lamps-cmp-pqc-algorithms): Proof-of-Possession por Descriptografia ML-KEM, Proteção MAC Baseada em KEM e Chaves Privadas com Retenção de Seed (2026-12-01)](pt-BR/2026-12-01-pqc_cmp_rfc9810_rfc9935_pki_lifecycle.pdf)
+- **English (EN):** [Day 74 - Post-Quantum Hybrid Public Key Encryption (HPKE WG draft-ietf-hpke-pq-05 & draft-reddy-hpke-hqc-01): ML-KEM/HQC C2PRI Combiners, Single-Stage SHAKE/TurboSHAKE KDFs, and TLS ECH/OHTTP Overhead (2026-12-02)](en/2026-12-02-pqc_hpke_mlkem_hqc_ech_ohttp.pdf)
+- **Português (PT-BR):** [Dia 74 - Criptografia Híbrida de Chave Pública Pós-Quântica (HPKE WG draft-ietf-hpke-pq-05 e draft-reddy-hpke-hqc-01): Combinadores C2PRI ML-KEM/HQC, KDFs Single-Stage SHAKE/TurboSHAKE e Overhead em TLS ECH/OHTTP (2026-12-02)](pt-BR/2026-12-02-pqc_hpke_mlkem_hqc_ech_ohttp.pdf)
+- **English (EN):** [Day 74 - Post-Quantum Hybrid Public Key Encryption (HPKE WG draft-ietf-hpke-pq-05 & draft-reddy-hpke-hqc-01): ML-KEM/HQC C2PRI Combiners, Single-Stage SHAKE/TurboSHAKE KDFs, and TLS ECH/OHTTP Overhead (2026-12-02)](en/2026-12-02-pqc_hpke_mlkem_hqc_ech_ohttp.pdf)
+- **Português (PT-BR):** [Dia 74 - Criptografia Híbrida de Chave Pública Pós-Quântica (HPKE WG draft-ietf-hpke-pq-05 e draft-reddy-hpke-hqc-01): Combinadores C2PRI ML-KEM/HQC, KDFs Single-Stage SHAKE/TurboSHAKE e Overhead em TLS ECH/OHTTP (2026-12-02)](pt-BR/2026-12-02-pqc_hpke_mlkem_hqc_ech_ohttp.pdf)
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
 
@@ -274,6 +274,12 @@ N/A
 - [IETF LAMPS WG draft-liu-lamps-cmp-pqc-algorithms-00: Post-Quantum Algorithm Profiles for the Certificate Management Protocol (CMP)](https://datatracker.ietf.org/doc/draft-liu-lamps-cmp-pqc-algorithms/)
 - [IETF RFC 9810: Internet X.509 Public Key Infrastructure -- Certificate Management Protocol (CMPv3)](https://www.rfc-editor.org/info/rfc9810)
 - [IETF RFC 9936: Use of ML-KEM in the Cryptographic Message Syntax (CMS)](https://www.rfc-editor.org/info/rfc9936)
+
+### Daily Tracking News & Resources (2026-12-02)
+- **IETF HPKE Working Group (`draft-ietf-hpke-pq-05`):** [Post-Quantum and Post-Quantum/Traditional Hybrid Algorithms for HPKE](https://datatracker.ietf.org/doc/html/draft-ietf-hpke-pq-05)
+- **IETF Individual Draft (`draft-reddy-hpke-hqc-01`):** [Hamming Quasi-Cyclic (HQC) Key Encapsulation Mechanisms for Hybrid Public Key Encryption (HPKE)](https://datatracker.ietf.org/doc/html/draft-reddy-hpke-hqc-01)
+- **IRTF CFRG (`draft-irtf-cfrg-concrete-hybrid-kems-04`):** [Concrete Hybrid PQ/T Key Encapsulation Mechanisms (MLKEM768-P256, MLKEM768-X25519 / X-Wing, MLKEM1024-P384)](https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-concrete-hybrid-kems-04)
+- **IETF COSE Working Group (`draft-ietf-cose-hpke-pq-pqt-00`):** [COSE HPKE PQ & PQ/T Algorithm Registrations](https://datatracker.ietf.org/doc/html/draft-ietf-cose-hpke-pq-pqt-00)
 
 ### NIST PQC Project Links
 *   [NIST Post-Quantum Cryptography Standardization Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
