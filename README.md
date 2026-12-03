@@ -19,10 +19,10 @@ The main objectives of this repository are:
 Here are the direct links to the latest study sheets and news digests:
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
-- **English (EN):** [Day 74 - Post-Quantum Hybrid Public Key Encryption (HPKE WG draft-ietf-hpke-pq-05 & draft-reddy-hpke-hqc-01): ML-KEM/HQC C2PRI Combiners, Single-Stage SHAKE/TurboSHAKE KDFs, and TLS ECH/OHTTP Overhead (2026-12-02)](en/2026-12-02-pqc_hpke_mlkem_hqc_ech_ohttp.pdf)
-- **Português (PT-BR):** [Dia 74 - Criptografia Híbrida de Chave Pública Pós-Quântica (HPKE WG draft-ietf-hpke-pq-05 e draft-reddy-hpke-hqc-01): Combinadores C2PRI ML-KEM/HQC, KDFs Single-Stage SHAKE/TurboSHAKE e Overhead em TLS ECH/OHTTP (2026-12-02)](pt-BR/2026-12-02-pqc_hpke_mlkem_hqc_ech_ohttp.pdf)
-- **English (EN):** [Day 74 - Post-Quantum Hybrid Public Key Encryption (HPKE WG draft-ietf-hpke-pq-05 & draft-reddy-hpke-hqc-01): ML-KEM/HQC C2PRI Combiners, Single-Stage SHAKE/TurboSHAKE KDFs, and TLS ECH/OHTTP Overhead (2026-12-02)](en/2026-12-02-pqc_hpke_mlkem_hqc_ech_ohttp.pdf)
-- **Português (PT-BR):** [Dia 74 - Criptografia Híbrida de Chave Pública Pós-Quântica (HPKE WG draft-ietf-hpke-pq-05 e draft-reddy-hpke-hqc-01): Combinadores C2PRI ML-KEM/HQC, KDFs Single-Stage SHAKE/TurboSHAKE e Overhead em TLS ECH/OHTTP (2026-12-02)](pt-BR/2026-12-02-pqc_hpke_mlkem_hqc_ech_ohttp.pdf)
+- **English (EN):** [Day 75 - Post-Quantum SSH Host & User Authentication (draft-ietf-sshm-composite-sigs-01, draft-sfluhrer-ssh-mldsa & CNSA 2.0): Composite ML-DSA/Ed25519 Signatures, RFC 9987 Agent Seed Serialization, and SSHFP DNS Records (2026-12-03)](en/2026-12-03-pqc_ssh_composite_mldsa_authentication_cnsa2.pdf)
+- **Português (PT-BR):** [Dia 75 - Autenticação Pós-Quântica de Hosts e Usuários no SSH (draft-ietf-sshm-composite-sigs-01, draft-sfluhrer-ssh-mldsa e CNSA 2.0): Assinaturas Compostas ML-DSA/Ed25519, Serialização de Seeds no Agente RFC 9987 e Registros DNS SSHFP (2026-12-03)](pt-BR/2026-12-03-pqc_ssh_composite_mldsa_authentication_cnsa2.pdf)
+- **English (EN):** [Day 75 - Post-Quantum SSH Host & User Authentication (draft-ietf-sshm-composite-sigs-01, draft-sfluhrer-ssh-mldsa & CNSA 2.0): Composite ML-DSA/Ed25519 Signatures, RFC 9987 Agent Seed Serialization, and SSHFP DNS Records (2026-12-03)](en/2026-12-03-pqc_ssh_composite_mldsa_authentication_cnsa2.pdf)
+- **Português (PT-BR):** [Dia 75 - Autenticação Pós-Quântica de Hosts e Usuários no SSH (draft-ietf-sshm-composite-sigs-01, draft-sfluhrer-ssh-mldsa e CNSA 2.0): Assinaturas Compostas ML-DSA/Ed25519, Serialização de Seeds no Agente RFC 9987 e Registros DNS SSHFP (2026-12-03)](pt-BR/2026-12-03-pqc_ssh_composite_mldsa_authentication_cnsa2.pdf)
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
 
@@ -280,6 +280,12 @@ N/A
 - **IETF Individual Draft (`draft-reddy-hpke-hqc-01`):** [Hamming Quasi-Cyclic (HQC) Key Encapsulation Mechanisms for Hybrid Public Key Encryption (HPKE)](https://datatracker.ietf.org/doc/html/draft-reddy-hpke-hqc-01)
 - **IRTF CFRG (`draft-irtf-cfrg-concrete-hybrid-kems-04`):** [Concrete Hybrid PQ/T Key Encapsulation Mechanisms (MLKEM768-P256, MLKEM768-X25519 / X-Wing, MLKEM1024-P384)](https://datatracker.ietf.org/doc/html/draft-irtf-cfrg-concrete-hybrid-kems-04)
 - **IETF COSE Working Group (`draft-ietf-cose-hpke-pq-pqt-00`):** [COSE HPKE PQ & PQ/T Algorithm Registrations](https://datatracker.ietf.org/doc/html/draft-ietf-cose-hpke-pq-pqt-00)
+
+### Daily Tracking News & Resources (2026-12-03)
+- [IETF SSHM WG draft-ietf-sshm-composite-sigs-01: Post-Quantum Composite Signatures in SSH (Damien Miller, OpenSSH, Nov 2026)](https://www.ietf.org/ietf-ftp/internet-drafts/draft-ietf-sshm-composite-sigs-01.html)
+- [IETF Draft draft-sfluhrer-ssh-mldsa-08: SSH Support of ML-DSA (Fluhrer et al., Aug 2026)](https://datatracker.ietf.org/doc/html/draft-sfluhrer-ssh-mldsa)
+- [IETF Draft draft-becker-cnsa2-ssh-profile-07: Commercial National Security Algorithm (CNSA) Suite 2.0 Profile for SSH (Oct 2026)](https://datatracker.ietf.org/doc/html/draft-becker-cnsa2-ssh-profile)
+- [RFC 10042: Post-Quantum/Traditional Hybrid Key Exchange with ML-KEM for Use in SSH (Aug 2026)](https://datatracker.ietf.org/doc/rfc10042/)
 
 ### NIST PQC Project Links
 *   [NIST Post-Quantum Cryptography Standardization Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
