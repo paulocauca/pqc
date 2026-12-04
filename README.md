@@ -19,10 +19,10 @@ The main objectives of this repository are:
 Here are the direct links to the latest study sheets and news digests:
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
-- **English (EN):** [Day 75 - Post-Quantum SSH Host & User Authentication (draft-ietf-sshm-composite-sigs-01, draft-sfluhrer-ssh-mldsa & CNSA 2.0): Composite ML-DSA/Ed25519 Signatures, RFC 9987 Agent Seed Serialization, and SSHFP DNS Records (2026-12-03)](en/2026-12-03-pqc_ssh_composite_mldsa_authentication_cnsa2.pdf)
-- **Português (PT-BR):** [Dia 75 - Autenticação Pós-Quântica de Hosts e Usuários no SSH (draft-ietf-sshm-composite-sigs-01, draft-sfluhrer-ssh-mldsa e CNSA 2.0): Assinaturas Compostas ML-DSA/Ed25519, Serialização de Seeds no Agente RFC 9987 e Registros DNS SSHFP (2026-12-03)](pt-BR/2026-12-03-pqc_ssh_composite_mldsa_authentication_cnsa2.pdf)
-- **English (EN):** [Day 75 - Post-Quantum SSH Host & User Authentication (draft-ietf-sshm-composite-sigs-01, draft-sfluhrer-ssh-mldsa & CNSA 2.0): Composite ML-DSA/Ed25519 Signatures, RFC 9987 Agent Seed Serialization, and SSHFP DNS Records (2026-12-03)](en/2026-12-03-pqc_ssh_composite_mldsa_authentication_cnsa2.pdf)
-- **Português (PT-BR):** [Dia 75 - Autenticação Pós-Quântica de Hosts e Usuários no SSH (draft-ietf-sshm-composite-sigs-01, draft-sfluhrer-ssh-mldsa e CNSA 2.0): Assinaturas Compostas ML-DSA/Ed25519, Serialização de Seeds no Agente RFC 9987 e Registros DNS SSHFP (2026-12-03)](pt-BR/2026-12-03-pqc_ssh_composite_mldsa_authentication_cnsa2.pdf)
+- **English (EN):** [Day 76 - AI-Accelerated Cryptanalysis & The December 2026 NSA PQC Advisory: Galactic Lattice Solvers, CNSA 2.0 Enforcement, and the 2027 WebPKI Acceleration (2026-12-04)](en/2026-12-04-pqc_ai_cryptanalysis_nsa_advisory_2027_acceleration.pdf)
+- **Português (PT-BR):** [Dia 76 - Criptoanálise Acelerada por IA e o Alerta PQC da NSA de Dezembro de 2026: Solucionadores Galácticos de Reticulados, Aplicação do CNSA 2.0 e a Aceleração da WebPKI para 2027 (2026-12-04)](pt-BR/2026-12-04-pqc_ai_cryptanalysis_nsa_advisory_2027_acceleration.pdf)
+- **English (EN):** [Day 76 - AI-Accelerated Cryptanalysis & The December 2026 NSA PQC Advisory: Galactic Lattice Solvers, CNSA 2.0 Enforcement, and the 2027 WebPKI Acceleration (2026-12-04)](en/2026-12-04-pqc_ai_cryptanalysis_nsa_advisory_2027_acceleration.pdf)
+- **Português (PT-BR):** [Dia 76 - Criptoanálise Acelerada por IA e o Alerta PQC da NSA de Dezembro de 2026: Solucionadores Galácticos de Reticulados, Aplicação do CNSA 2.0 e a Aceleração da WebPKI para 2027 (2026-12-04)](pt-BR/2026-12-04-pqc_ai_cryptanalysis_nsa_advisory_2027_acceleration.pdf)
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
 
@@ -286,6 +286,14 @@ N/A
 - [IETF Draft draft-sfluhrer-ssh-mldsa-08: SSH Support of ML-DSA (Fluhrer et al., Aug 2026)](https://datatracker.ietf.org/doc/html/draft-sfluhrer-ssh-mldsa)
 - [IETF Draft draft-becker-cnsa2-ssh-profile-07: Commercial National Security Algorithm (CNSA) Suite 2.0 Profile for SSH (Oct 2026)](https://datatracker.ietf.org/doc/html/draft-becker-cnsa2-ssh-profile)
 - [RFC 10042: Post-Quantum/Traditional Hybrid Key Exchange with ML-KEM for Use in SSH (Aug 2026)](https://datatracker.ietf.org/doc/rfc10042/)
+
+### Daily Tracking News & Resources (2026-12-04)
+- [NSA Cybersecurity Advisory: Immediate Actions to Push Toward Post-Quantum (Dec 2026)](https://media.defense.gov/2026/Dec/01/2004039413/-1/-1/0/CSA_Immediate_Actions_Push_Toward_PQC.PDF)
+- [Cloudflare Blog: Post-quantum cryptography is still safe & Project Quantum Leap (Dec 2026)](https://blog.cloudflare.com/project-quantum-leap/)
+- [UK NCSC Statement on Recent Post-Quantum Cryptography Research (Dec 2026)](https://www.ncsc.gov.uk/news/ncsc-statement-on-recent-post-quantum-cryptography-research)
+- [CyberScoop: NSA urges faster move to quantum-resistant encryption (Dec 2026)](https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/)
+- [ISOC Pulse: Post-Quantum TLS Is Reaching the Web, but Adoption Is More Concentrated Than It Looks (Nov 2026)](https://pulse.internetsociety.org/en/blog/2026/11/post-quantum-tls-is-reaching-the-web-but-adoption-is-more-concentrated-than-it-looks)
+- [Teleport Blog: Update on Post-Quantum Cryptography Support in Teleport (Dec 2026)](https://goteleport.com/blog/post-quantum-cryptography-support/)
 
 ### NIST PQC Project Links
 *   [NIST Post-Quantum Cryptography Standardization Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
