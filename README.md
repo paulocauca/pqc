@@ -19,10 +19,10 @@ The main objectives of this repository are:
 Here are the direct links to the latest study sheets and news digests:
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
-- **English (EN):** [Day 76 - AI-Accelerated Cryptanalysis & The December 2026 NSA PQC Advisory: Galactic Lattice Solvers, CNSA 2.0 Enforcement, and the 2027 WebPKI Acceleration (2026-12-04)](en/2026-12-04-pqc_ai_cryptanalysis_nsa_advisory_2027_acceleration.pdf)
-- **Português (PT-BR):** [Dia 76 - Criptoanálise Acelerada por IA e o Alerta PQC da NSA de Dezembro de 2026: Solucionadores Galácticos de Reticulados, Aplicação do CNSA 2.0 e a Aceleração da WebPKI para 2027 (2026-12-04)](pt-BR/2026-12-04-pqc_ai_cryptanalysis_nsa_advisory_2027_acceleration.pdf)
-- **English (EN):** [Day 76 - AI-Accelerated Cryptanalysis & The December 2026 NSA PQC Advisory: Galactic Lattice Solvers, CNSA 2.0 Enforcement, and the 2027 WebPKI Acceleration (2026-12-04)](en/2026-12-04-pqc_ai_cryptanalysis_nsa_advisory_2027_acceleration.pdf)
-- **Português (PT-BR):** [Dia 76 - Criptoanálise Acelerada por IA e o Alerta PQC da NSA de Dezembro de 2026: Solucionadores Galácticos de Reticulados, Aplicação do CNSA 2.0 e a Aceleração da WebPKI para 2027 (2026-12-04)](pt-BR/2026-12-04-pqc_ai_cryptanalysis_nsa_advisory_2027_acceleration.pdf)
+- **English (EN):** [Day 77 - Post-Quantum Key Exchange on the Wire (TLS 1.3, SSH, and IKEv2): Split-ClientHello Failures, Key-Share Prediction, and CVE-2026-115846 Downgrades (2026-12-05)](en/2026-12-05-pqc_key_exchange_on_the_wire_tls_ssh_ikev2.pdf)
+- **Português (PT-BR):** [Dia 77 - Troca de Chaves Pós-Quântica na Rede (TLS 1.3, SSH e IKEv2): Falhas de Split-ClientHello, Predição de Key-Share e Downgrades CVE-2026-115846 (2026-12-05)](pt-BR/2026-12-05-pqc_key_exchange_on_the_wire_tls_ssh_ikev2.pdf)
+- **English (EN):** [Day 77 - Post-Quantum Key Exchange on the Wire (TLS 1.3, SSH, and IKEv2): Split-ClientHello Failures, Key-Share Prediction, and CVE-2026-115846 Downgrades (2026-12-05)](en/2026-12-05-pqc_key_exchange_on_the_wire_tls_ssh_ikev2.pdf)
+- **Português (PT-BR):** [Dia 77 - Troca de Chaves Pós-Quântica na Rede (TLS 1.3, SSH e IKEv2): Falhas de Split-ClientHello, Predição de Key-Share e Downgrades CVE-2026-115846 (2026-12-05)](pt-BR/2026-12-05-pqc_key_exchange_on_the_wire_tls_ssh_ikev2.pdf)
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
 
@@ -294,6 +294,14 @@ N/A
 - [CyberScoop: NSA urges faster move to quantum-resistant encryption (Dec 2026)](https://cyberscoop.com/nsa-post-quantum-cryptography-advisory/)
 - [ISOC Pulse: Post-Quantum TLS Is Reaching the Web, but Adoption Is More Concentrated Than It Looks (Nov 2026)](https://pulse.internetsociety.org/en/blog/2026/11/post-quantum-tls-is-reaching-the-web-but-adoption-is-more-concentrated-than-it-looks)
 - [Teleport Blog: Update on Post-Quantum Cryptography Support in Teleport (Dec 2026)](https://goteleport.com/blog/post-quantum-cryptography-support/)
+
+### Daily Tracking News & Resources (2026-12-05)
+- [SecSIG Research Library: Post-quantum key exchange on the wire: TLS, SSH, IPsec and what breaks (Dec 4, 2026)](https://secsig.org/research-library/infrastructure-security/post-quantum-on-the-wire/)
+- [NSA Cybersecurity Advisory PP-26-4956: Immediate Actions to Push Toward Post-Quantum (Dec 2026)](https://www.aha.org/system/files/media/file/2026/12/national-security-agency-cybersecurity-advisory-immediate-actions-to-push-toward-post-quantum-december-2026.pdf)
+- [IETF RFC 10024: Post-Quantum Traditional (PQ/T) Hybrid Key Agreement Mechanisms for TLS 1.3](https://www.rfc-editor.org/rfc/rfc10024)
+- [IETF RFC 10042: Post-Quantum/Traditional Hybrid Key Exchange with ML-KEM for Use in SSH](https://www.rfc-editor.org/rfc/rfc10042)
+- [Libreswan Security Advisory CVE-2026-115846: Hybrid key exchange fallback to classic exchange (Nov 16, 2026)](https://libreswan.org/security/CVE-2026-115846/CVE-2026-115846.txt)
+- [MDPI Computers (Dec 2026): Post-Quantum Migration Overhead Across TLS 1.3, IPsec/IKEv2, WireGuard and Ledger Signatures](https://www.mdpi.com/2073-431x/15/12/892)
 
 ### NIST PQC Project Links
 *   [NIST Post-Quantum Cryptography Standardization Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
