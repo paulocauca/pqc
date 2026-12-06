@@ -19,10 +19,10 @@ The main objectives of this repository are:
 Here are the direct links to the latest study sheets and news digests:
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
-- **English (EN):** [Day 77 - Post-Quantum Key Exchange on the Wire (TLS 1.3, SSH, and IKEv2): Split-ClientHello Failures, Key-Share Prediction, and CVE-2026-115846 Downgrades (2026-12-05)](en/2026-12-05-pqc_key_exchange_on_the_wire_tls_ssh_ikev2.pdf)
-- **Português (PT-BR):** [Dia 77 - Troca de Chaves Pós-Quântica na Rede (TLS 1.3, SSH e IKEv2): Falhas de Split-ClientHello, Predição de Key-Share e Downgrades CVE-2026-115846 (2026-12-05)](pt-BR/2026-12-05-pqc_key_exchange_on_the_wire_tls_ssh_ikev2.pdf)
-- **English (EN):** [Day 77 - Post-Quantum Key Exchange on the Wire (TLS 1.3, SSH, and IKEv2): Split-ClientHello Failures, Key-Share Prediction, and CVE-2026-115846 Downgrades (2026-12-05)](en/2026-12-05-pqc_key_exchange_on_the_wire_tls_ssh_ikev2.pdf)
-- **Português (PT-BR):** [Dia 77 - Troca de Chaves Pós-Quântica na Rede (TLS 1.3, SSH e IKEv2): Falhas de Split-ClientHello, Predição de Key-Share e Downgrades CVE-2026-115846 (2026-12-05)](pt-BR/2026-12-05-pqc_key_exchange_on_the_wire_tls_ssh_ikev2.pdf)
+- **English (EN):** [Day 78 - Cross-Protocol Post-Quantum Signature Overhead & X.509 Profiles (RFC 9881 & RFC 9909): External-Mu HSM Signing, TCP initcwnd Breaches, and IKE_AUTH Fragmentation (2026-12-06)](en/2026-12-06-pqc_signature_overhead_x509_rfc9881_rfc9909_external_mu.pdf)
+- **Português (PT-BR):** [Dia 78 - Overhead Multiprotocolo de Assinaturas Pós-Quânticas e Perfis X.509 (RFC 9881 e RFC 9909): Assinatura HSM via External-Mu, Violação da TCP initcwnd e Fragmentação no IKE_AUTH (2026-12-06)](pt-BR/2026-12-06-pqc_signature_overhead_x509_rfc9881_rfc9909_external_mu.pdf)
+- **English (EN):** [Day 78 - Cross-Protocol Post-Quantum Signature Overhead & X.509 Profiles (RFC 9881 & RFC 9909): External-Mu HSM Signing, TCP initcwnd Breaches, and IKE_AUTH Fragmentation (2026-12-06)](en/2026-12-06-pqc_signature_overhead_x509_rfc9881_rfc9909_external_mu.pdf)
+- **Português (PT-BR):** [Dia 78 - Overhead Multiprotocolo de Assinaturas Pós-Quânticas e Perfis X.509 (RFC 9881 e RFC 9909): Assinatura HSM via External-Mu, Violação da TCP initcwnd e Fragmentação no IKE_AUTH (2026-12-06)](pt-BR/2026-12-06-pqc_signature_overhead_x509_rfc9881_rfc9909_external_mu.pdf)
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
 
@@ -302,6 +302,13 @@ N/A
 - [IETF RFC 10042: Post-Quantum/Traditional Hybrid Key Exchange with ML-KEM for Use in SSH](https://www.rfc-editor.org/rfc/rfc10042)
 - [Libreswan Security Advisory CVE-2026-115846: Hybrid key exchange fallback to classic exchange (Nov 16, 2026)](https://libreswan.org/security/CVE-2026-115846/CVE-2026-115846.txt)
 - [MDPI Computers (Dec 2026): Post-Quantum Migration Overhead Across TLS 1.3, IPsec/IKEv2, WireGuard and Ledger Signatures](https://www.mdpi.com/2073-431x/15/12/892)
+
+### Daily Tracking News & Resources (2026-12-06)
+- [MDPI Computers (Dec 2026, Vol. 15, Issue 12, 892): Post-Quantum Migration Overhead Across TLS 1.3, IPsec/IKEv2, WireGuard and Ledger Signatures](https://mdpi.com/2073-431X/15/12/892)
+- [IETF RFC 9881: Internet X.509 Public Key Infrastructure — Algorithm Identifiers for ML-DSA](https://www.rfc-editor.org/info/rfc9881/)
+- [IETF RFC 9909: Internet X.509 Public Key Infrastructure — Algorithm Identifiers for SLH-DSA](https://www.rfc-editor.org/rfc/rfc9909.html)
+- [NHI Mgmt Group: ML-DSA and SLH-DSA Post-Quantum Signatures Guide — Parameter Sets, Certificates and Migration Order](https://nhimg.org/pq-signatures-ml-dsa-slh-dsa-guide)
+- [Zyberum Security (Dec 4, 2026): Post-Quantum Cryptography Migration Technical Guide](https://zyberum.com/insights/post-quantum-cryptography-migration-guide)
 
 ### NIST PQC Project Links
 *   [NIST Post-Quantum Cryptography Standardization Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
