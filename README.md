@@ -19,10 +19,10 @@ The main objectives of this repository are:
 Here are the direct links to the latest study sheets and news digests:
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
-- **English (EN):** [Day 78 - Cross-Protocol Post-Quantum Signature Overhead & X.509 Profiles (RFC 9881 & RFC 9909): External-Mu HSM Signing, TCP initcwnd Breaches, and IKE_AUTH Fragmentation (2026-12-06)](en/2026-12-06-pqc_signature_overhead_x509_rfc9881_rfc9909_external_mu.pdf)
-- **Português (PT-BR):** [Dia 78 - Overhead Multiprotocolo de Assinaturas Pós-Quânticas e Perfis X.509 (RFC 9881 e RFC 9909): Assinatura HSM via External-Mu, Violação da TCP initcwnd e Fragmentação no IKE_AUTH (2026-12-06)](pt-BR/2026-12-06-pqc_signature_overhead_x509_rfc9881_rfc9909_external_mu.pdf)
-- **English (EN):** [Day 78 - Cross-Protocol Post-Quantum Signature Overhead & X.509 Profiles (RFC 9881 & RFC 9909): External-Mu HSM Signing, TCP initcwnd Breaches, and IKE_AUTH Fragmentation (2026-12-06)](en/2026-12-06-pqc_signature_overhead_x509_rfc9881_rfc9909_external_mu.pdf)
-- **Português (PT-BR):** [Dia 78 - Overhead Multiprotocolo de Assinaturas Pós-Quânticas e Perfis X.509 (RFC 9881 e RFC 9909): Assinatura HSM via External-Mu, Violação da TCP initcwnd e Fragmentação no IKE_AUTH (2026-12-06)](pt-BR/2026-12-06-pqc_signature_overhead_x509_rfc9881_rfc9909_external_mu.pdf)
+- **English (EN):** [Day 79 - Post-Quantum Automated Certificate Management (ACME draft-ar-acme-pqc-tlsjws-02, RFC 9964 & RFC 9883): Deprecating ES256, AKP JWS Rollovers, and PKCS#10 ML-KEM Proof-of-Possession (2026-12-07)](en/2026-12-07-pqc_acme_rfc9964_rfc9883_pkcs10_automation.pdf)
+- **Português (PT-BR):** [Dia 79 - Gerenciamento Automatizado de Certificados Pós-Quântico (ACME draft-ar-acme-pqc-tlsjws-02, RFC 9964 e RFC 9883): Depreciação do ES256, Rollover JWS com AKP e Proof-of-Possession ML-KEM no PKCS#10 (2026-12-07)](pt-BR/2026-12-07-pqc_acme_rfc9964_rfc9883_pkcs10_automation.pdf)
+- **English (EN):** [Day 79 - Post-Quantum Automated Certificate Management (ACME draft-ar-acme-pqc-tlsjws-02, RFC 9964 & RFC 9883): Deprecating ES256, AKP JWS Rollovers, and PKCS#10 ML-KEM Proof-of-Possession (2026-12-07)](en/2026-12-07-pqc_acme_rfc9964_rfc9883_pkcs10_automation.pdf)
+- **Português (PT-BR):** [Dia 79 - Gerenciamento Automatizado de Certificados Pós-Quântico (ACME draft-ar-acme-pqc-tlsjws-02, RFC 9964 e RFC 9883): Depreciação do ES256, Rollover JWS com AKP e Proof-of-Possession ML-KEM no PKCS#10 (2026-12-07)](pt-BR/2026-12-07-pqc_acme_rfc9964_rfc9883_pkcs10_automation.pdf)
 
 *To see the full learning progression, view the [Study Timeline](./timeline).*
 
@@ -309,6 +309,12 @@ N/A
 - [IETF RFC 9909: Internet X.509 Public Key Infrastructure — Algorithm Identifiers for SLH-DSA](https://www.rfc-editor.org/rfc/rfc9909.html)
 - [NHI Mgmt Group: ML-DSA and SLH-DSA Post-Quantum Signatures Guide — Parameter Sets, Certificates and Migration Order](https://nhimg.org/pq-signatures-ml-dsa-slh-dsa-guide)
 - [Zyberum Security (Dec 4, 2026): Post-Quantum Cryptography Migration Technical Guide](https://zyberum.com/insights/post-quantum-cryptography-migration-guide)
+
+### Daily Tracking News & Resources (2026-12-07)
+* [IETF ACME WG: Post-Quantum Algorithm Agility for ACME (draft-ar-acme-pqc-tlsjws-02)](https://datatracker.ietf.org/doc/html/draft-ar-acme-pqc-tlsjws-02) (December 3, 2026)
+* [RFC 9964: ML-DSA for JSON Object Signing and Encryption (JOSE) and CBOR Object Signing and Encryption (COSE)](https://www.rfc-editor.org/rfc/rfc9964.html) (May 2026)
+* [RFC 9883: An Attribute for Statement of Possession of a Private Key (PKCS#10 / CRMF ML-KEM Enrollment)](https://www.rfc-editor.org/rfc/rfc9883.html) (October 2025)
+* [RFC 9935: Internet X.509 Public Key Infrastructure - Algorithm Identifiers for ML-KEM](https://www.rfc-editor.org/rfc/rfc9935.html) (March 2026)
 
 ### NIST PQC Project Links
 *   [NIST Post-Quantum Cryptography Standardization Project](https://csrc.nist.gov/projects/post-quantum-cryptography)
